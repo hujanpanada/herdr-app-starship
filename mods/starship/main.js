@@ -214,7 +214,7 @@ export default class Starship extends View {
                   .text_size(10)
                   .font_bold()
                   .text_color("#39e6f6")
-                  .child("SPACESHIP"),
+                  .child("STARSHIP"),
               ),
           )
           .child(
