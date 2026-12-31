@@ -1,4 +1,26 @@
+# Herdr generated files
 *.d.ts
 jsconfig.json
+*.error
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Databases & caches
+*.db
+*.sqlite
+*.sqlite-*
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+out/
+
+# OS metadata
 .DS_Store
 Thumbs.db
